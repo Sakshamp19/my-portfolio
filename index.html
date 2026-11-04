@@ -1,198 +1,506 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saksham Pradhan | Portfolio</title>
-    <!-- FontAwesome for icons fgfgd-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
-    <link rel="stylesheet" href="1.css">
-    <style>
-        
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Saksham Pradhan — Backend & Platform Engineer</title>
+  <meta name="description" content="Portfolio of Saksham Pradhan — Backend & Platform Engineer specializing in Go, Kubernetes, Kafka, and Distributed Infrastructure.">
+  <meta name="theme-color" content="#050505">
 
-    </style>
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Saksham Pradhan — Backend & Platform Engineer">
+  <meta property="og:description" content="Building resilient distributed systems, microservices, and AI infrastructure.">
+  <meta property="og:image" content="./IMG_3892_1.jpg">
+
+  <!-- Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Linear / Vercel / GetLayers Style CSS -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>
-    AOS.init({
-        duration: 1000,  // Animation duration (in ms)
-        easing: 'ease-in-out',  // Smooth easing effect
-        once: true,  // Animation only happens once
-    });
-</script>
-<script>
-    function toggleMenu() {
-        const navLinks = document.querySelector(".nav-links");
-        navLinks.classList.toggle("open");
-    }
-</script>
 
-    
-    <div class="outer-screen">
-        <div class="inner-screen-one">
-            <nav class="navbar">
-                <div class="menu-icon" onclick="toggleMenu()">
-                    <i class="fas fa-bars"></i>
-                </div>
-                <ul class="nav-links">
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#certifications">Certifications</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    
-                </ul>
-            </nav>
-            
+  <!-- Film Noise Texture -->
+  <div class="noise-overlay" aria-hidden="true"></div>
 
-            <section class="hero" id="about" data-aos="fade-up">
-                <div class="hero-text">
-                    <h1>Hello, I'm Saksham Pradhan</h1>
-                    <p>Backend Software Engineer | Go | Distributed Systems | Cloud Computing</p>
-                    <a href="resume.pdf" download class="resume-btn">Download Resume</a>
-                    <p style="margin-top: 20px;">
-                        Backend Software Engineer passionate about Go, Distributed Systems, Cloud Computing, and scalable backend applications.
-                    </p>
-                </div>
-                <div class="hero-image">
-                    <img  src="./IMG_3892_1.jpg" alt="Saksham Pradhan">
-                </div>
-            </section>
+  <!-- ========================================================
+       FROSTED GLASS NAVIGATION
+       ======================================================== -->
+  <header class="nav-container">
+    <nav class="glass-nav" aria-label="Main Navigation">
+      <a href="#hero" class="nav-logo magnetic-target">
+        <span class="logo-dot"></span>
+        <span>saksham.sh</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#experience" class="nav-link magnetic-target">Experience</a></li>
+        <li><a href="#projects" class="nav-link magnetic-target">Projects</a></li>
+        <li><a href="#stack" class="nav-link magnetic-target">Stack</a></li>
+        <li><a href="#contact" class="nav-link magnetic-target">Contact</a></li>
+      </ul>
+
+      <a href="resume.pdf" download class="nav-resume-btn magnetic-target">
+        <i data-lucide="file-down" style="width: 13px; height: 13px;"></i>
+        <span>Resume</span>
+      </a>
+
+      <button class="mobile-toggle" aria-label="Open mobile menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ========================================================
+       HERO SECTION — BRUTALIST & IMPACTFUL
+       ======================================================== -->
+  <section id="hero" class="hero">
+    <!-- Abstract Data Stream Canvas -->
+    <canvas id="streamCanvas" class="hero-canvas"></canvas>
+
+    <div class="container hero-grid">
+      <!-- Left Column: Typography -->
+      <div>
+        <div class="hero-badge-row">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            <span>AVAILABLE FOR PLATFORM & AI ROLES</span>
+          </div>
+          <span class="meta-location">LPU CSE • EX-RAZORPAY</span>
         </div>
 
-        <div class="inner-screen-one">
-            <section id="projects" class="content-section" data-aos="fade-up">
-                <h2>Projects</h2>
-                <div class="project-container">
-                    <div class="project">
-                        <h3>URL Shortener</h3>
-                        <p>Developed a scalable URL shortening service using Go, PostgreSQL and REST APIs with support for efficient URL redirection and analytics.</p>
-                    </div>
-                    <div class="project">
-                        <h3>AI Chatbot</h3>
-                        <p>Developed an AI-powered chatbot for seamless user interactions.</p>
-                    </div>
-                    <div class="project">
-                        <h3>Spotify Terraform Management</h3>
-                        <p>Automated Spotify playlist management using Terraform.</p>
-                    </div>
-                    <div class="project">
-                        <h3>Password Evaluation Tool</h3>
-                        <p>Built a password evaluation tool to assess the strength of passwords based on common security rules and patterns.</p>
-                    </div>
-                    <div class="project">
-                        <h3>AI Phishing Detection Tool</h3>
-                        <p>A machine learning-based system designed to detect and prevent phishing attacks by analyzing email content, sender behavior, and patterns.</p>
-                    </div>
-                    <div class="project">
-                        <h3>Workforce Management System</h3>
-                        <p>Built a workforce management web application during my internship at Aditya Birla Group to streamline temporary manpower requests and improve operational efficiency.</p>
-                    </div>
-                </div>
-            </section>
+        <h1 class="hero-title">
+          <span class="gradient-text">Architecting Distributed Systems.</span><br>
+          <span class="blue-accent">Building Resilient Platforms.</span>
+        </h1>
 
-            <section id="experience" class="content-section" data-aos="fade-up">
-                <h2>Experience</h2>
-                <div class="experience-container">
-                    <div class="experience">
-                        <h3>Software Development Engineer Intern - Razorpay</h3>
-                        <p>
-                            Built backend microservices in Go for the Payments Platform (Refunds & Settlements), contributing to production systems, event-driven workflows, and service monitoring using Prometheus and Grafana.
-                        </p>
-                    </div>
-                    <div class="experience">
-                        <h3>Summer Intern - Aditya Birla Group</h3>
-                        <p>Worked on a web application for temporary manpower requests.</p>
-                    </div>
-                    <div class="experience">
-                        <h3>Freelancer - Outlier AI</h3>
-                        <p>Worked on AI-driven analytics solutions, contributing to data science projects and delivering actionable insights.</p>
-                    </div>
-                </div>
-            </section>
-            <section id="certifications" class="content-section" data-aos="fade-up">
-                <h2>Certifications</h2>
-                <div class="certifications-container">
-                    <a class="certification-link" style="text-decoration-line: none;" href="https://drive.google.com/file/d/16PZzLdCVOKYTX6qgW3nJlot-bWv4-0jp/view?usp=drive_link">
-                    <div class="certification">
-                        <h3>Cloud Computing - IIT Kharagpur (NPTEL)</h3>
-                        <p>Completed a skill certification in Cloud Computing from IIT Kharagpur through NPTEL.</p>
-                    </div>
-                    </a>
-                
+        <p class="hero-description">
+          I'm <strong>Saksham Pradhan</strong> — a Backend & Platform Engineer focused on high-throughput Go microservices, event-driven architecture, and agentic AI infrastructure. Previously SDE Intern on the Payments Platform at Razorpay.
+        </p>
 
-                    <a class="certification-link" style="text-decoration-line: none;" href="https://drive.google.com/file/d/1OPxc2HBXEFvzA_8RZUgqG-3aSsIwwK94/view?usp=drive_link"> 
-                    <div class="certification">
-                        <h3>Google Cyber-Security Specialisation</h3>
-                        <p>Completed a series of courses covering security fundamentals, endpoint protection, incident response, and risk management. Developed skills in detecting and mitigating cyber threats using industry-standard tools and frameworks.</p>
-                    </div>
-                    </a>
-
-
-                    <a class="certification-link" style="text-decoration-line: none;" href="https://drive.google.com/file/d/10MJfBvmgP18NE3ixaqiC8xyWyffw04rM/view?usp=sharing">
-                    <div class="certification">
-                        <h3>CipherSchools Cybersecurity - CipherSchools</h3>
-                        <p>Learned practical cybersecurity techniques, including ethical hacking, penetration testing, and security auditing. Explored real-world case studies to understand vulnerabilities and defense mechanisms.</p>
-                    </div>
-                    </a>
-                    <a class="certification-link" style="text-decoration-line: none;" href="https://drive.google.com/file/d/1XPIpzk7RiCO5k4ZWGhjbUbM8F9ekrMDq/view?usp=drive_link">
-                    <div class="certification">
-                        <h3>MasterCard Cybersecurity Job Simulation - Forage</h3>
-                        <p>Engaged in a hands-on job simulation, analyzing security incidents, identifying threats, and implementing protective measures in a simulated enterprise environment. Developed skills in threat intelligence and risk assessment.</p>
-                    </div>
-                    </a>
-                    <a class="certification-link" style="text-decoration-line: none;" href="https://drive.google.com/file/d/1Ekco3wzqoEnEV7nJxm8Oo1UCWT6KzZIx/view?usp=drive_link">
-                    <div class="certification">
-                        <h3>Goldman Sachs - Software Engineering Job Simulation - Forage</h3>
-                        <p>Gained experience in software development and problem-solving by working on a simulated project. Developed skills in coding, debugging, and software optimization, mimicking real-world tasks at Goldman Sachs.</p>
-                    </div>
-                    </a>
-                    <a class="certification-link" style="text-decoration-line: none;" href="https://drive.google.com/file/d/1j5Tqew_BGQO-OkDGPr-gdAR8qzutHsI0/view?usp=drive_link">
-                    <div class="certification">
-                        <h3>Tata Group – ESG Job Simulation - Forage</h3>
-                        <p>Learned about Environmental, Social, and Governance (ESG) principles in a corporate setting. Worked on projects related to sustainability, ethical business practices, and corporate responsibility in a simulated Tata Group environment.</p>
-                    </div>
-                    </a>
-                </div>
-            </section>
-
-
-            <!-- Contact Section -->
-            <section id="contact" class="contact-section" data-aos="fade-up">
-                <h2>Contact Me</h2>
-                <div class="social-icons">
-                    <a href="https://www.linkedin.com/in/saksham-pradhan19" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://github.com/sakshamp19" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://www.instagram.com/prashant1659__" target=""><i class="fab fa-instagram"></i></a>
-                </div>
-                <p>sakshamp428@gmail.com</p>
-            </section>
-
-            <section>
-                <div class="map">
-                    <iframe  style="border-radius: 15px;" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3410.7482400044983!2d75.70229287581441!3d31.255392074336367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a5f5e9c489cf3%3A0x4049a5409d53c300!2sLovely%20Professional%20University!5e0!3m2!1sen!2sin!4v1738948763359!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                </div>
-
-                <div class="contact-form">
-                    <!-- <h1>Contact Form</h1> -->
-                    <form action="https://api.web3forms.com/submit" method="POST">
-                        <input type="hidden" name="access_key" value="ff3cb501-09a1-4809-ba14-40fdae8d5842">
-                        <div>
-                        <input type="name" class="form-input" placeholder="Enter full name"></div>
-                        <div>
-                        <input type="email" class="form-input" placeholder="Enter Email"></div>
-                        <div>
-                        <textarea class="form-input" name="message" id="" rows="2" cols="67" placeholder="Your message"></textarea></div>
-                        <input class="form-btn" type="submit">
-                    </form>
-                </div>
-            </section>
-            <footer>
-                <p>© 2026 Saksham Pradhan</p>
-            </footer>
+        <div class="hero-cta-group">
+          <a href="resume.pdf" download class="btn-primary magnetic-target">
+            <i data-lucide="download" style="width: 15px; height: 15px;"></i>
+            <span>Download Resume</span>
+          </a>
+          <a href="#contact" class="btn-secondary magnetic-target">
+            <span>Get in Touch</span>
+            <i data-lucide="arrow-right" style="width: 14px; height: 14px;"></i>
+          </a>
+          <a href="https://github.com/Sakshamp19" target="_blank" rel="noopener noreferrer" class="icon-cta magnetic-target" aria-label="GitHub">
+            <i data-lucide="github" style="width: 18px; height: 18px;"></i>
+          </a>
+          <a href="https://linkedin.com/in/saksham-pradhan19" target="_blank" rel="noopener noreferrer" class="icon-cta magnetic-target" aria-label="LinkedIn">
+            <i data-lucide="linkedin" style="width: 18px; height: 18px;"></i>
+          </a>
         </div>
+      </div>
+
+      <!-- Right Column: Prominent Portrait Card -->
+      <div>
+        <div class="hero-portrait-card spotlight-card">
+          <img src="./IMG_3892_1.jpg" alt="Saksham Pradhan" class="portrait-img">
+          <div class="portrait-caption">
+            <div>
+              <div class="portrait-role">Saksham Pradhan</div>
+              <div class="portrait-company">Payments Platform • Razorpay</div>
+            </div>
+            <span class="mono" style="font-size: 0.72rem; color: #34d399;">Active // 2026</span>
+          </div>
+        </div>
+      </div>
     </div>
+  </section>
+
+  <!-- ========================================================
+       TECH STACK INFINITE MARQUEE
+       ======================================================== -->
+  <section class="marquee-section" id="stack" aria-label="Core Technologies">
+    <div class="marquee-track">
+      <div class="marquee-item"><i data-lucide="cpu" style="width: 14px; height: 14px; color: var(--electric-blue);"></i> <span>GOLANG</span></div>
+      <div class="marquee-item"><i data-lucide="layers" style="width: 14px; height: 14px; color: var(--cyan-accent);"></i> <span>KUBERNETES</span></div>
+      <div class="marquee-item"><i data-lucide="activity" style="width: 14px; height: 14px; color: var(--purple-accent);"></i> <span>APACHE KAFKA</span></div>
+      <div class="marquee-item"><i data-lucide="cloud" style="width: 14px; height: 14px; color: #fff;"></i> <span>AWS BEDROCK</span></div>
+      <div class="marquee-item"><i data-lucide="database" style="width: 14px; height: 14px; color: var(--electric-blue);"></i> <span>QDRANT VECTOR DB</span></div>
+      <div class="marquee-item"><i data-lucide="code" style="width: 14px; height: 14px; color: var(--cyan-accent);"></i> <span>TERRAFORM</span></div>
+      <div class="marquee-item"><i data-lucide="server" style="width: 14px; height: 14px; color: var(--purple-accent);"></i> <span>POSTGRESQL</span></div>
+      <div class="marquee-item"><i data-lucide="zap" style="width: 14px; height: 14px; color: #fff;"></i> <span>REDIS</span></div>
+      <div class="marquee-item"><i data-lucide="box" style="width: 14px; height: 14px; color: var(--electric-blue);"></i> <span>DOCKER</span></div>
+      <div class="marquee-item"><i data-lucide="gauge" style="width: 14px; height: 14px; color: var(--cyan-accent);"></i> <span>PROMETHEUS / PROMQL</span></div>
+      <div class="marquee-item"><i data-lucide="shield" style="width: 14px; height: 14px; color: var(--purple-accent);"></i> <span>KONG EDGE</span></div>
+
+      <!-- Duplicate for seamless loop -->
+      <div class="marquee-item"><i data-lucide="cpu" style="width: 14px; height: 14px; color: var(--electric-blue);"></i> <span>GOLANG</span></div>
+      <div class="marquee-item"><i data-lucide="layers" style="width: 14px; height: 14px; color: var(--cyan-accent);"></i> <span>KUBERNETES</span></div>
+      <div class="marquee-item"><i data-lucide="activity" style="width: 14px; height: 14px; color: var(--purple-accent);"></i> <span>APACHE KAFKA</span></div>
+      <div class="marquee-item"><i data-lucide="cloud" style="width: 14px; height: 14px; color: #fff;"></i> <span>AWS BEDROCK</span></div>
+      <div class="marquee-item"><i data-lucide="database" style="width: 14px; height: 14px; color: var(--electric-blue);"></i> <span>QDRANT VECTOR DB</span></div>
+      <div class="marquee-item"><i data-lucide="code" style="width: 14px; height: 14px; color: var(--cyan-accent);"></i> <span>TERRAFORM</span></div>
+      <div class="marquee-item"><i data-lucide="server" style="width: 14px; height: 14px; color: var(--purple-accent);"></i> <span>POSTGRESQL</span></div>
+      <div class="marquee-item"><i data-lucide="zap" style="width: 14px; height: 14px; color: #fff;"></i> <span>REDIS</span></div>
+      <div class="marquee-item"><i data-lucide="box" style="width: 14px; height: 14px; color: var(--electric-blue);"></i> <span>DOCKER</span></div>
+      <div class="marquee-item"><i data-lucide="gauge" style="width: 14px; height: 14px; color: var(--cyan-accent);"></i> <span>PROMETHEUS / PROMQL</span></div>
+      <div class="marquee-item"><i data-lucide="shield" style="width: 14px; height: 14px; color: var(--purple-accent);"></i> <span>KONG EDGE</span></div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       EXPERIENCE — ASYMMETRICAL BENTO BOX
+       ======================================================== -->
+  <section id="experience" class="section-wrapper">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-label">01 // PRODUCTION RECORD</div>
+        <h2 class="section-heading">Engineering Experience</h2>
+        <p class="section-desc">Measurable engineering deliverables across payment infrastructure, internal platforms, and AI benchmarks.</p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Razorpay (Large Bento Card - 8 Cols) -->
+        <div class="bento-card-large spotlight-card">
+          <div>
+            <div class="bento-header">
+              <div>
+                <h3 class="bento-role">Software Development Engineer Intern</h3>
+                <div class="bento-company">Razorpay • Payments Platform (Refunds & Settlements)</div>
+              </div>
+              <span class="bento-period">Aug 2025 – Jun 2026</span>
+            </div>
+
+            <div class="bento-metric-highlight">
+              <div>
+                <div class="bento-stat">-60%</div>
+                <div class="bento-stat-label">Support Tickets MoM (1,208 → 480)</div>
+              </div>
+              <div style="border-left: 1px solid rgba(255, 255, 255, 0.1); padding-left: 14px;">
+                <div class="bento-stat" style="color: var(--cyan-accent);">52/58</div>
+                <div class="bento-stat-label">Agent Readiness Score (from 36)</div>
+              </div>
+            </div>
+
+            <div class="bento-bullet-list">
+              <div class="bento-bullet">
+                <span>Drove Settlements alerting & proactive bug fixes as a core CX3.0 deliverable, surfacing failures before customer impact.</span>
+              </div>
+              <div class="bento-bullet">
+                <span>Built Claude Code agentic setup skills for 4 microservices; synced YAML runbooks with a <strong>Qdrant vector database</strong> via Viveka for semantic on-call incident triage.</span>
+              </div>
+              <div class="bento-bullet">
+                <span>Led multi-region migration of Refunds service to V3 Kubernetes pipeline across Mumbai & Singapore using Helm and Spinnaker.</span>
+              </div>
+              <div class="bento-bullet">
+                <span>Architected retry queue + Dead Letter Queue (DLQ) for Transaction Recorder, eliminating silent data loss on transient timeouts.</span>
+              </div>
+              <div class="bento-bullet">
+                <span>Decomposed ~34 admin, merchant, and S2S routes off monolith onto Kong Edge with dedicated Terraform policies.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bento-tags">
+            <span class="bento-tag">Go</span>
+            <span class="bento-tag">Kubernetes</span>
+            <span class="bento-tag">Kafka</span>
+            <span class="bento-tag">Qdrant</span>
+            <span class="bento-tag">Prometheus</span>
+            <span class="bento-tag">Terraform</span>
+            <span class="bento-tag">Kong Edge</span>
+          </div>
+        </div>
+
+        <!-- Outlier AI (Small Bento Card - 4 Cols) -->
+        <div class="bento-card-small spotlight-card">
+          <div>
+            <div class="bento-header">
+              <div>
+                <h3 class="bento-role" style="font-size: 1.15rem;">AI Freelancer</h3>
+                <div class="bento-company">Outlier AI</div>
+              </div>
+              <span class="bento-period">2024 – 2025</span>
+            </div>
+
+            <p style="font-size: 0.9rem; color: var(--text-sub); line-height: 1.6; margin-bottom: 20px;">
+              Developed AI-driven data analysis models and refined LLM outputs for reasoning consistency, scalability, and performance through prompt engineering and iterative evaluation.
+            </p>
+
+            <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 14px; margin-bottom: 20px;">
+              <div class="mono" style="font-size: 0.72rem; color: var(--cyan-accent); margin-bottom: 4px;">BENCHMARK FOCUS:</div>
+              <div style="font-size: 0.82rem; color: #fff;">Factual consistency & LLM prompt optimization</div>
+            </div>
+          </div>
+
+          <div class="bento-tags">
+            <span class="bento-tag">LLM Evaluation</span>
+            <span class="bento-tag">Prompt Eng.</span>
+            <span class="bento-tag">Data Analysis</span>
+          </div>
+        </div>
+
+        <!-- Aditya Birla Group (Wide Bento Card - 12 Cols) -->
+        <div class="bento-card-wide spotlight-card">
+          <div>
+            <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 6px;">
+              <h3 class="bento-role">Summer Intern — Aditya Birla Group</h3>
+              <span class="bento-period">Jun 2024 – Aug 2024</span>
+            </div>
+            <p style="font-size: 0.9rem; color: var(--text-sub); max-width: 720px;">
+              Built a workforce-management web application automating temporary manpower requests with 99.9% MySQL uptime and an optimized interface.
+            </p>
+          </div>
+
+          <div style="display: flex; gap: 24px; align-items: center;">
+            <div style="text-align: right;">
+              <div class="mono" style="font-size: 1.5rem; font-weight: 700; color: #fff;">-30%</div>
+              <div class="mono" style="font-size: 0.72rem; color: var(--text-dim);">Allocation Time</div>
+            </div>
+            <div style="text-align: right;">
+              <div class="mono" style="font-size: 1.5rem; font-weight: 700; color: var(--cyan-accent);">+40%</div>
+              <div class="mono" style="font-size: 0.72rem; color: var(--text-dim);">Submission Efficiency</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       PROJECTS (CODE-CENTRIC IDE / TERMINAL TABS)
+       ======================================================== -->
+  <section id="projects" class="section-wrapper" style="border-top: 1px solid var(--border-subtle); background: #060608;">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-label">02 // CODE ARCHITECTURE</div>
+        <h2 class="section-heading">Featured Projects</h2>
+        <p class="section-desc">Production-grade systems code, telemetry pipelines, and infrastructure modules.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: Go URL Shortener -->
+        <div class="ide-card spotlight-card">
+          <div class="ide-titlebar">
+            <div class="ide-dots">
+              <span class="ide-dot" style="background:#ef4444;"></span>
+              <span class="ide-dot" style="background:#f59e0b;"></span>
+              <span class="ide-dot" style="background:#10b981;"></span>
+            </div>
+            <div class="ide-tab active">
+              <i data-lucide="file-code" style="width: 12px; height: 12px; color: var(--cyan-accent);"></i>
+              <span>url_shortener.go</span>
+            </div>
+            <span class="mono" style="font-size: 0.7rem; color: var(--text-dim);">Go • Redis</span>
+          </div>
+
+          <div class="ide-body">
+            <div>
+              <h3 class="ide-proj-title">URL Shortener & Telemetry Engine</h3>
+              
+              <pre class="ide-code-block"><code><span class="code-comment">// Clean Architecture + Async Redis Analytics</span>
+<span class="code-keyword">type</span> <span class="code-type">ShortenerService</span> <span class="code-keyword">struct</span> {
+    repo  <span class="code-type">PostgresRepo</span>
+    cache <span class="code-type">RedisCache</span>
+    otel  <span class="code-type">Tracer</span>
+}
+
+<span class="code-keyword">func</span> (s *<span class="code-type">ShortenerService</span>) <span class="code-func">Redirect</span>(ctx, slug) {
+    <span class="code-comment">// Non-blocking async telemetry dispatch (0ms latency impact)</span>
+    <span class="code-keyword">go</span> s.publishAnalytics(slug, ctx.GeoIP, ctx.UserAgent)
+    <span class="code-keyword">return</span> s.cache.GetOrQuery(slug)
+}</code></pre>
+
+              <p style="font-size: 0.88rem; color: var(--text-sub); line-height: 1.6; margin-bottom: 16px;">
+                High-throughput Go service using Base62 encoding, custom slugs, and Redis rate limiting. Instrumented with OpenTelemetry, Prometheus, and Grafana for latency observability.
+              </p>
+            </div>
+
+            <div class="ide-footer">
+              <span class="mono" style="font-size: 0.75rem; color: var(--cyan-accent);">0ms Redirect Overhead</span>
+              <a href="https://github.com/Sakshamp19" target="_blank" rel="noopener noreferrer" class="ide-link">
+                <span>View Repository</span>
+                <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Valobot -->
+        <div class="ide-card spotlight-card">
+          <div class="ide-titlebar">
+            <div class="ide-dots">
+              <span class="ide-dot"></span><span class="ide-dot"></span><span class="ide-dot"></span>
+            </div>
+            <div class="ide-tab active">
+              <i data-lucide="file-code" style="width: 12px; height: 12px; color: var(--electric-blue);"></i>
+              <span>valobot_engine.py</span>
+            </div>
+            <span class="mono" style="font-size: 0.7rem; color: var(--text-dim);">AWS Bedrock</span>
+          </div>
+
+          <div class="ide-body">
+            <div>
+              <h3 class="ide-proj-title">Valobot — Esports Intelligence Assistant</h3>
+
+              <pre class="ide-code-block"><code><span class="code-comment"># AWS Bedrock Team Synergy Orchestrator</span>
+<span class="code-keyword">class</span> <span class="code-type">ValoRosterEngine</span>:
+    <span class="code-keyword">def</span> <span class="code-func">optimize_composition</span>(self, map_name, opponent_comp):
+        prompt = f<span class="code-string">"Balance roles for {map_name} against {opponent_comp}"</span>
+        response = bedrock_runtime.invoke_model(
+            modelId=<span class="code-string">"anthropic.claude-v2"</span>,
+            body=json.dumps({<span class="code-string">"prompt"</span>: prompt})
+        )
+        <span class="code-keyword">return</span> parse_synergy_matrix(response)</code></pre>
+
+              <p style="font-size: 0.88rem; color: var(--text-sub); line-height: 1.6; margin-bottom: 16px;">
+                Esports assistant helping Valorant managers make player-selection decisions via role balancing, performance stats, and synergy algorithms deployed on cloud.
+              </p>
+            </div>
+
+            <div class="ide-footer">
+              <span class="mono" style="font-size: 0.75rem; color: var(--electric-blue);">AWS Bedrock LLM</span>
+              <a href="https://github.com/Sakshamp19" target="_blank" rel="noopener noreferrer" class="ide-link">
+                <span>View Repository</span>
+                <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Password Evaluation Tool -->
+        <div class="ide-card spotlight-card">
+          <div class="ide-titlebar">
+            <div class="ide-dots">
+              <span class="ide-dot"></span><span class="ide-dot"></span><span class="ide-dot"></span>
+            </div>
+            <div class="ide-tab active">
+              <i data-lucide="file-code" style="width: 12px; height: 12px; color: var(--purple-accent);"></i>
+              <span>EntropyScorer.java</span>
+            </div>
+            <span class="mono" style="font-size: 0.7rem; color: var(--text-dim);">Spring Boot</span>
+          </div>
+
+          <div class="ide-body">
+            <div>
+              <h3 class="ide-proj-title">Password Security & Entropy Engine</h3>
+
+              <pre class="ide-code-block"><code><span class="code-comment">// Shannon Information Entropy Analyzer</span>
+<span class="code-keyword">public</span> <span class="code-type">EntropyScore</span> <span class="code-func">calculate</span>(String rawPassword) {
+    <span class="code-type">int</span> poolSize = calculatePoolDiversity(rawPassword);
+    <span class="code-type">double</span> entropy = rawPassword.length() * (Math.log(poolSize) / Math.log(2));
+    <span class="code-type">boolean</span> leaked = checkDictionary(rawPassword);
+    <span class="code-keyword">return</span> <span class="code-keyword">new</span> <span class="code-type">EntropyScore</span>(entropy, leaked);
+}</code></pre>
+
+              <p style="font-size: 0.88rem; color: var(--text-sub); line-height: 1.6; margin-bottom: 16px;">
+                Spring Boot analyzer evaluating password strength via Shannon entropy, dictionary checks, leaked credential hashes, and brute-force crack time estimates.
+              </p>
+            </div>
+
+            <div class="ide-footer">
+              <span class="mono" style="font-size: 0.75rem; color: var(--purple-accent);">Entropy & Resistance</span>
+              <a href="https://github.com/Sakshamp19" target="_blank" rel="noopener noreferrer" class="ide-link">
+                <span>View Repository</span>
+                <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Spotify Terraform -->
+        <div class="ide-card spotlight-card">
+          <div class="ide-titlebar">
+            <div class="ide-dots">
+              <span class="ide-dot"></span><span class="ide-dot"></span><span class="ide-dot"></span>
+            </div>
+            <div class="ide-tab active">
+              <i data-lucide="file-code" style="width: 12px; height: 12px; color: #fff;"></i>
+              <span>main.tf</span>
+            </div>
+            <span class="mono" style="font-size: 0.7rem; color: var(--text-dim);">Terraform • AWS</span>
+          </div>
+
+          <div class="ide-body">
+            <div>
+              <h3 class="ide-proj-title">Managing Spotify Using Terraform</h3>
+
+              <pre class="ide-code-block"><code><span class="code-comment"># Declarative Infrastructure as Code</span>
+<span class="code-keyword">resource</span> <span class="code-string">"spotify_playlist"</span> <span class="code-string">"engineering"</span> {
+    name        = <span class="code-string">"Engineering Flow"</span>
+    description = <span class="code-string">"Managed via declarative Terraform HCL"</span>
+    tracks      = var.track_uris
+}
+
+<span class="code-keyword">module</span> <span class="code-string">"aws_state"</span> {
+    source = <span class="code-string">"./modules/s3-backend"</span>
+}</code></pre>
+
+              <p style="font-size: 0.88rem; color: var(--text-sub); line-height: 1.6; margin-bottom: 16px;">
+                Automated Spotify playlist lifecycle and resource provisioning using reusable Terraform modules with AWS access control, networking, and state storage.
+              </p>
+            </div>
+
+            <div class="ide-footer">
+              <span class="mono" style="font-size: 0.75rem; color: #fff;">IaC & GitOps</span>
+              <a href="https://github.com/Sakshamp19" target="_blank" rel="noopener noreferrer" class="ide-link">
+                <span>View Repository</span>
+                <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================
+       CONTACT & FOOTER
+       ======================================================== -->
+  <footer id="contact" class="footer-wrap">
+    <div class="container">
+      <div style="max-width: 680px; margin-bottom: 50px;">
+        <div class="section-label">03 // TRANSMISSION</div>
+        <h2 style="font-size: clamp(2rem, 3.8vw, 3rem); font-weight: 700; color: #fff; margin-bottom: 14px;">
+          Have a system to build?
+        </h2>
+        <p style="font-size: 1rem; color: var(--text-sub); line-height: 1.65; margin-bottom: 24px;">
+          Reach out for distributed backend architecture, AI agentic engineering, or platform roles.
+        </p>
+
+        <div style="display: flex; gap: 14px; align-items: center; flex-wrap: wrap;">
+          <a href="mailto:sakshamp428@gmail.com" class="btn-primary magnetic-target">
+            <i data-lucide="mail" style="width: 15px; height: 15px;"></i>
+            <span>sakshamp428@gmail.com</span>
+          </a>
+          <button id="copyEmailBtn" class="btn-secondary magnetic-target" aria-label="Copy email">
+            <span>Copy Address</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-inner">
+        <div class="footer-brand">
+          © 2026 Saksham Pradhan • Systems & Platform Engineering
+        </div>
+        <div class="footer-social-links">
+          <a href="https://github.com/Sakshamp19" target="_blank" rel="noopener noreferrer" class="footer-social-link">GitHub</a>
+          <a href="https://linkedin.com/in/saksham-pradhan19" target="_blank" rel="noopener noreferrer" class="footer-social-link">LinkedIn</a>
+          <a href="resume.pdf" download class="footer-social-link">Resume PDF</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script>
+    if (window.lucide) {
+      window.lucide.createIcons();
+    }
+  </script>
 </body>
 </html>

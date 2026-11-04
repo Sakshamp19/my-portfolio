@@ -1,0 +1,24 @@
+{
+  "name": "saksham-pradhan-portfolio",
+  "version": "2.0.0",
+  "description": "Award-winning personal portfolio for Saksham Pradhan — Backend, Platform & AI Engineer",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sakshamp19/my-portfolio.git"
+  },
+  "keywords": [
+    "portfolio",
+    "backend-engineer",
+    "platform-engineer",
+    "golang",
+    "distributed-systems",
+    "razorpay"
+  ],
+  "author": "Saksham Pradhan",
+  "license": "MIT"
+}

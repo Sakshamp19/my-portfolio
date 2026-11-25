@@ -125,6 +125,8 @@
   <section class="marquee-section" id="stack" aria-label="Core Technologies">
     <div class="marquee-track">
       <div class="marquee-item"><i data-lucide="cpu" style="width: 14px; height: 14px; color: var(--electric-blue);"></i> <span>GOLANG</span></div>
+      <div class="marquee-item"><i data-lucide="terminal" style="width: 14px; height: 14px; color: var(--electric-blue);"></i> <span>PYTHON</span></div>
+      <div class="marquee-item"><i data-lucide="shield-alert" style="width: 14px; height: 14px; color: var(--cyan-accent);"></i> <span>FASTAPI</span></div>
       <div class="marquee-item"><i data-lucide="layers" style="width: 14px; height: 14px; color: var(--cyan-accent);"></i> <span>KUBERNETES</span></div>
       <div class="marquee-item"><i data-lucide="activity" style="width: 14px; height: 14px; color: var(--purple-accent);"></i> <span>APACHE KAFKA</span></div>
       <div class="marquee-item"><i data-lucide="cloud" style="width: 14px; height: 14px; color: #fff;"></i> <span>AWS BEDROCK</span></div>
@@ -138,6 +140,8 @@
 
       <!-- Duplicate for seamless loop -->
       <div class="marquee-item"><i data-lucide="cpu" style="width: 14px; height: 14px; color: var(--electric-blue);"></i> <span>GOLANG</span></div>
+      <div class="marquee-item"><i data-lucide="terminal" style="width: 14px; height: 14px; color: var(--electric-blue);"></i> <span>PYTHON</span></div>
+      <div class="marquee-item"><i data-lucide="shield-alert" style="width: 14px; height: 14px; color: var(--cyan-accent);"></i> <span>FASTAPI</span></div>
       <div class="marquee-item"><i data-lucide="layers" style="width: 14px; height: 14px; color: var(--cyan-accent);"></i> <span>KUBERNETES</span></div>
       <div class="marquee-item"><i data-lucide="activity" style="width: 14px; height: 14px; color: var(--purple-accent);"></i> <span>APACHE KAFKA</span></div>
       <div class="marquee-item"><i data-lucide="cloud" style="width: 14px; height: 14px; color: #fff;"></i> <span>AWS BEDROCK</span></div>
@@ -282,6 +286,64 @@
       </div>
 
       <div class="projects-grid">
+        <!-- Featured Project: MANDATE — AI Spending Firewall & Policy Engine -->
+        <div class="ide-card ide-card-featured spotlight-card">
+          <div class="ide-titlebar">
+            <div class="ide-dots">
+              <span class="ide-dot" style="background:#ef4444;"></span>
+              <span class="ide-dot" style="background:#f59e0b;"></span>
+              <span class="ide-dot" style="background:#10b981;"></span>
+            </div>
+            <div class="ide-tab active">
+              <i data-lucide="shield-check" style="width: 12px; height: 12px; color: var(--cyan-accent);"></i>
+              <span>mandate_firewall.py</span>
+            </div>
+            <span class="mono" style="font-size: 0.7rem; color: var(--cyan-accent);">FLAGSHIP // AI SPENDING FIREWALL</span>
+          </div>
+
+          <div class="ide-body">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 8px; margin-bottom: 8px;">
+                <h3 class="ide-proj-title" style="margin-bottom: 0;">MANDATE — AI Spending Firewall & Policy Engine</h3>
+                <span class="mono" style="font-size: 0.72rem; color: var(--electric-blue); background: rgba(0, 112, 243, 0.1); border: 1px solid rgba(0, 112, 243, 0.25); padding: 3px 8px; border-radius: 4px;">100% RED-TEAM DEFENSE RATE</span>
+              </div>
+              
+              <pre class="ide-code-block"><code><span class="code-comment"># Decouple LLM intent generation from payment execution via deterministic 12-rule policy engine</span>
+<span class="code-keyword">async def</span> <span class="code-func">enforce_spending_firewall</span>(intent: <span class="code-type">AgentSpendingIntent</span>) -&gt; <span class="code-type">PolicyDecision</span>:
+    <span class="code-keyword">await</span> screen_prompt_injection(intent.raw_prompt)  <span class="code-comment"># Screening layer before tool execution</span>
+    policy_engine.evaluate(intent, rules=[<span class="code-string">"budget_caps"</span>, <span class="code-string">"merchant_whitelist"</span>, <span class="code-string">"velocity_limits"</span>])
+    
+    <span class="code-comment"># PayPal Orders v2 with per-attempt idempotency keys &amp; tamper-evident SHA-256 audit hash chain</span>
+    decision_hash = audit_chain.append(intent, policy_decision)
+    <span class="code-keyword">return await</span> paypal_gateway.authorize_and_capture(intent, idempotency_key=intent.idempotency_key)</code></pre>
+
+              <p style="font-size: 0.88rem; color: var(--text-sub); line-height: 1.6; margin-bottom: 16px;">
+                Built an AI spending firewall in FastAPI that decouples LLM intent generation from payment execution, enforced by a deterministic 12-rule policy engine (budget caps, merchant whitelists, velocity limits) with Pydantic validation. Integrated PayPal Orders v2 with token caching, two-step authorize/capture, and per-attempt idempotency keys to guarantee zero duplicate charges, backed by a tamper-evident SHA-256 audit hash chain and a 32-scenario red-team harness with a 100% defense rate against prompt-injection and structuring attacks.
+              </p>
+
+              <div class="bento-tags" style="margin-bottom: 16px;">
+                <span class="bento-tag">Python</span>
+                <span class="bento-tag">FastAPI</span>
+                <span class="bento-tag">Pydantic</span>
+                <span class="bento-tag">PayPal Orders v2</span>
+                <span class="bento-tag">React</span>
+                <span class="bento-tag">PostgreSQL</span>
+                <span class="bento-tag">Docker</span>
+                <span class="bento-tag">SHA-256 Audit Chain</span>
+                <span class="bento-tag">Prompt-Injection Defense</span>
+              </div>
+            </div>
+
+            <div class="ide-footer">
+              <span class="mono" style="font-size: 0.75rem; color: var(--cyan-accent);">Zero Duplicate Charges • Idempotent Execution</span>
+              <a href="https://github.com/Sakshamp19" target="_blank" rel="noopener noreferrer" class="ide-link">
+                <span>View Repository</span>
+                <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
         <!-- Project 1: Go URL Shortener -->
         <div class="ide-card spotlight-card">
           <div class="ide-titlebar">

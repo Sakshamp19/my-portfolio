@@ -683,6 +683,10 @@ body {
   gap: 24px;
 }
 
+.ide-card-featured {
+  grid-column: span 2;
+}
+
 .ide-card {
   position: relative;
   background: #09090b;
@@ -847,6 +851,9 @@ body {
   }
   .projects-grid {
     grid-template-columns: 1fr;
+  }
+  .ide-card-featured {
+    grid-column: span 1;
   }
 }
 

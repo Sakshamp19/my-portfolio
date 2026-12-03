@@ -6,7 +6,7 @@
 const { KNOWLEDGE_CHUNKS, retrieveChunks } = require('./_knowledge');
 const { screenPromptInjection, checkRateLimit } = require('./_guardrail');
 
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 
 module.exports = async function handler(req, res) {
   if (req.method !== 'POST') {

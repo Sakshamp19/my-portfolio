@@ -6,7 +6,7 @@
 const { retrieveChunks } = require('./_knowledge');
 const { screenPromptInjection, checkRateLimit, getCached, setCached } = require('./_guardrail');
 
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 
 function sendSSE(res, event, data) {
   res.write(`event: ${event}\ndata: ${JSON.stringify(data)}\n\n`);
